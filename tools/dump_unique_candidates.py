@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.stdout.reconfigure(encoding="utf-8")
 INC = ROOT / "sources" / "05-播客转写" / "_增量条目"
-MG = ROOT / "sources" / "05-播客转写" / "_归并"
+WATER = ROOT / "research" / "_归并水位线.json"
 OUT = ROOT / "research" / "_待归并候选总表.md"
 
 LABELS = ["触发", "动作", "数字", "原话", "边界声明", "跨阶段", "备注"]
@@ -40,9 +40,13 @@ def field(body, label):
 by_pool = defaultdict(lambda: {"cids": [], "buckets": []})
 info = {}
 
-# 待归并的桶
-todo = [f.stem for f in sorted(INC.glob("*.md"))
-        if "第二轮增量" not in (MG / f.name).read_text(encoding="utf-8")]
+# 仅取水位线之后的候选，不看桶文件上的历史轮次标记。
+try:
+    MIN_PID = int(json.loads(WATER.read_text(encoding="utf-8"))["merged_through"]) + 1
+except Exception:
+    MIN_PID = 2612
+
+todo = [f.stem for f in sorted(INC.glob("*.md"))]
 
 for bucket in todo:
     t = (INC / f"{bucket}.md").read_text(encoding="utf-8")
@@ -52,6 +56,8 @@ for bucket in todo:
         body = t[pos:end]
         pid = re.search(r"\*\*P(\d{4})\*\*", body)
         pid = f"P{pid.group(1)}" if pid else cid
+        if pid.startswith("P") and int(pid[1:]) < MIN_PID:
+            continue
         name = re.search(r"^## B\d{2}-\d{3}\s*·\s*(.+)$", body, re.M)
         oid = re.search(r"期次\s*\|\s*`([A-Za-z0-9]{12,24})`", body)
         ts = re.search(r"`\[(\d{2}:\d{2}:\d{2})\]`", body)

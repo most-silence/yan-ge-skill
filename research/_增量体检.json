@@ -1,8 +1,6 @@
 {
- "status": "new",
- "known_titles": 1092,
+ "status": "ok",
+ "known_titles": 1102,
  "remote_latest": 15,
- "new": [
-  "眼哥股市会 26.11.18"
- ]
+ "new": []
 }

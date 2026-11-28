@@ -75,12 +75,19 @@ def main():
         return m.group(1) if m else None
 
     # 证据行按 target 分组
+    # 轮次标签：已有「第二轮」则本轮为第三轮（batch-102/103/104/105）
+    is_third = "第二轮增量并入" in t
+    round_tag = "第三轮" if is_third else "第二轮"
+    round_date = "2026-11-28" if is_third else "2026-11-18"
+    round_batches = "batch-102/103/104/105" if is_third else "batch-99/100/101"
+    ev_prefix = f"增量（{round_tag} {round_date}）"
+
     ev_by_target = {}
     for e in entries:
         if e["mode"] != "merge":
             continue
         ev_by_target.setdefault(e["target"], []).append(
-            f"- **增量（第二轮 2026-11-18）**：{e['cid']}（`{e['oid']}` "
+            f"- **{ev_prefix}**：{e['cid']}（`{e['oid']}` "
             f"`[{e['ts']}]`）——{e['brief']}")
 
     n_ev = n_skip = 0
@@ -89,7 +96,7 @@ def main():
         if bid and bid in ev_by_target:
             # 幂等：该 target 的第一条证据行已存在就整组跳过
             first = ev_by_target[bid][0]
-            if first in blk or re.search(r"增量（第二轮[^\n]*" + re.escape(bid), blk):
+            if first in blk or re.search(re.escape(round_tag) + r"[^\n]*" + re.escape(bid), blk):
                 # 逐条判重
                 add = [ln for ln in ev_by_target[bid] if ln not in blk]
             else:
@@ -154,7 +161,7 @@ def main():
                 f"- **代表原话**：**待补** —— 本条候选（{e['cid']}）未附逐字引文；"
                 f"缺引文的期次：`{e['oid']}`")
         parts_b.append(f"- **归入了**：{e['cid']}")
-        parts_b.append("- **备注**：增量单列（batch-99/100/101，2026-11-18）"
+        parts_b.append(f"- **备注**：增量单列（{round_batches}，{round_date}）"
                        + (f"：{reason}" if reason else ""))
         node = (f"\n### {full_id} · {e.get('single_name','')}\n\n"
                 + "\n".join(parts_b) + "\n")
@@ -178,8 +185,9 @@ def main():
     # 标记
     n_m = sum(1 for e in entries if e["mode"] == "merge")
     n_s = sum(1 for e in entries if e["mode"] == "single")
-    if "第二轮增量并入" not in t:
-        foot = f"\n> 第二轮增量并入：{n_m} 归入 / {n_s} 单列（batch-99/100/101，2026-11-18）\n\n"
+    marker = f"{round_tag}增量并入"
+    if marker not in t:
+        foot = f"\n> {marker}：{n_m} 归入 / {n_s} 单列（{round_batches}，{round_date}）\n\n"
         ins = re.search(r"\n## 三、冲突清单", t)
         t = (t[:ins.start()] + foot + t[ins.start():]) if ins else t.rstrip() + "\n\n" + foot
 

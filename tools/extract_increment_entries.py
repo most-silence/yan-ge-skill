@@ -22,7 +22,9 @@ DST.mkdir(exist_ok=True)
 
 MIN_PID = 2612
 if "--from" in sys.argv:
-    MIN_PID = int(sys.argv[sys.argv.index("--from")].lstrip("P"))
+    i = sys.argv.index("--from")
+    raw = sys.argv[i + 1] if i + 1 < len(sys.argv) else ""
+    MIN_PID = int(raw.lstrip("Pp"))
 elif WATER.exists():
     try:
         MIN_PID = int(json.loads(WATER.read_text(encoding="utf-8"))["merged_through"]) + 1
