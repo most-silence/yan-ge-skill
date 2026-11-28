@@ -1,18 +1,18 @@
 [
  {
-  "cid": "B06-346",
+  "cid": "B06-348",
   "mode": "merge",
-  "target": "M04",
-  "oid": "6affb7fafe62f8f52c4deff0",
-  "ts": "00:03:23",
+  "target": "M19",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:00:18",
   "brief": ""
  },
  {
-  "cid": "B06-347",
+  "cid": "B06-349",
   "mode": "merge",
-  "target": "M08",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:06:33",
+  "target": "M19",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:06:30",
   "brief": ""
  }
 ]

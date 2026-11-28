@@ -1,26 +1,99 @@
 [
  {
-  "cid": "B21-386",
+  "cid": "B21-389",
   "mode": "merge",
-  "target": "M23",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:22:48",
+  "target": "M19",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:01:53",
   "brief": ""
  },
  {
-  "cid": "B21-387",
+  "cid": "B21-390",
   "mode": "merge",
-  "target": "M25",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:12:03",
+  "target": "M19",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:02:40",
   "brief": ""
  },
  {
-  "cid": "B21-388",
+  "cid": "B21-391",
   "mode": "merge",
-  "target": "M23",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:16:29",
+  "target": "M19",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:03:47",
+  "brief": ""
+ },
+ {
+  "cid": "B21-392",
+  "mode": "merge",
+  "target": "M40",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:05:19",
+  "brief": ""
+ },
+ {
+  "cid": "B21-393",
+  "mode": "single",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:16:00",
+  "single_id": "S",
+  "single_name": "劝人不上杠杆的资格来自亲身爆仓（15年借钱上杠杆）",
+  "single_body": "触发：劝人不上杠杆的资格来自亲身爆仓：15年借钱上杠杆 动作：见候选 B21-393；桶内无同类节点，按「宁可单列」处理。 具体数字：见候选。 原话：> [00:16:00] 见 _规则候选/batch-106"
+ },
+ {
+  "cid": "B21-394",
+  "mode": "merge",
+  "target": "M19",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:01:14",
+  "brief": ""
+ },
+ {
+  "cid": "B21-395",
+  "mode": "merge",
+  "target": "M19",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:05:53",
+  "brief": ""
+ },
+ {
+  "cid": "B21-396",
+  "mode": "merge",
+  "target": "M19",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:07:10",
+  "brief": ""
+ },
+ {
+  "cid": "B21-397",
+  "mode": "merge",
+  "target": "M19",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:10:27",
+  "brief": ""
+ },
+ {
+  "cid": "B21-398",
+  "mode": "merge",
+  "target": "M19",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:12:29",
+  "brief": ""
+ },
+ {
+  "cid": "B21-399",
+  "mode": "merge",
+  "target": "M19",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:13:32",
+  "brief": ""
+ },
+ {
+  "cid": "B21-400",
+  "mode": "merge",
+  "target": "M19",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:21:35",
   "brief": ""
  }
 ]

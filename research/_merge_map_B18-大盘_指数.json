@@ -1,138 +1,146 @@
 [
  {
-  "cid": "B18-667",
+  "cid": "B18-684",
+  "mode": "merge",
+  "target": "G09",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:01:11",
+  "brief": ""
+ },
+ {
+  "cid": "B18-685",
+  "mode": "merge",
+  "target": "A08",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:05:41",
+  "brief": ""
+ },
+ {
+  "cid": "B18-686",
+  "mode": "merge",
+  "target": "S05",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:07:04",
+  "brief": ""
+ },
+ {
+  "cid": "B18-687",
   "mode": "merge",
   "target": "S08",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:00:43",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:07:49",
   "brief": ""
  },
  {
-  "cid": "B18-668",
-  "mode": "merge",
-  "target": "G09",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:00:55",
-  "brief": ""
- },
- {
-  "cid": "B18-669",
-  "mode": "merge",
-  "target": "G09",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:01:25",
-  "brief": ""
- },
- {
-  "cid": "B18-670",
-  "mode": "merge",
-  "target": "A01",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:04:24",
-  "brief": ""
- },
- {
-  "cid": "B18-671",
-  "mode": "merge",
-  "target": "G09",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:08:19",
-  "brief": ""
- },
- {
-  "cid": "B18-672",
-  "mode": "merge",
-  "target": "M02",
-  "oid": "6affb7fafe62f8f52c4deff0",
-  "ts": "00:00:50",
-  "brief": ""
- },
- {
-  "cid": "B18-673",
-  "mode": "merge",
-  "target": "H01",
-  "oid": "6affb7fafe62f8f52c4deff0",
-  "ts": "00:02:21",
-  "brief": ""
- },
- {
-  "cid": "B18-674",
-  "mode": "merge",
-  "target": "A08",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:04:10",
-  "brief": ""
- },
- {
-  "cid": "B18-675",
-  "mode": "merge",
-  "target": "G09",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:11:29",
-  "brief": ""
- },
- {
-  "cid": "B18-676",
-  "mode": "merge",
-  "target": "A01",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:22:48",
-  "brief": ""
- },
- {
-  "cid": "B18-677",
+  "cid": "B18-688",
   "mode": "merge",
   "target": "H20",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:24:53",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:11:25",
   "brief": ""
  },
  {
-  "cid": "B18-678",
+  "cid": "B18-689",
   "mode": "merge",
-  "target": "H25",
-  "oid": "6b03f11d4ecad672d4102a34",
-  "ts": "00:02:43",
+  "target": "H20",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:13:40",
   "brief": ""
  },
  {
-  "cid": "B18-679",
+  "cid": "B18-690",
   "mode": "merge",
-  "target": "M20",
-  "oid": "6b03f11d4ecad672d4102a34",
-  "ts": "00:06:50",
+  "target": "G04",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:05:19",
   "brief": ""
  },
  {
-  "cid": "B18-680",
+  "cid": "B18-691",
   "mode": "merge",
   "target": "G09",
-  "oid": "6b03f11d4ecad672d4102a34",
-  "ts": "00:08:36",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:05:54",
   "brief": ""
  },
  {
-  "cid": "B18-681",
+  "cid": "B18-692",
+  "mode": "merge",
+  "target": "M20",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:06:07",
+  "brief": ""
+ },
+ {
+  "cid": "B18-693",
+  "mode": "merge",
+  "target": "G09",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:04:00",
+  "brief": ""
+ },
+ {
+  "cid": "B18-694",
   "mode": "merge",
   "target": "A08",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:05:12",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:09:05",
   "brief": ""
  },
  {
-  "cid": "B18-682",
+  "cid": "B18-695",
   "mode": "merge",
-  "target": "H08",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:06:28",
+  "target": "J03",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:10:27",
   "brief": ""
  },
  {
-  "cid": "B18-683",
+  "cid": "B18-696",
   "mode": "merge",
-  "target": "H27",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:12:03",
+  "target": "M20",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:13:32",
+  "brief": ""
+ },
+ {
+  "cid": "B18-697",
+  "mode": "merge",
+  "target": "G09",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:15:30",
+  "brief": ""
+ },
+ {
+  "cid": "B18-698",
+  "mode": "merge",
+  "target": "G09",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:17:52",
+  "brief": ""
+ },
+ {
+  "cid": "B18-699",
+  "mode": "merge",
+  "target": "G09",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:19:19",
+  "brief": ""
+ },
+ {
+  "cid": "B18-700",
+  "mode": "merge",
+  "target": "H19",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:19:09",
+  "brief": ""
+ },
+ {
+  "cid": "B18-701",
+  "mode": "merge",
+  "target": "H20",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:05:48",
   "brief": ""
  }
 ]

@@ -1,100 +1,154 @@
 [
  {
-  "cid": "B20-291",
+  "cid": "B20-303",
   "mode": "merge",
-  "target": "M12",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:01:25",
+  "target": "M44",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:09:12",
   "brief": ""
  },
  {
-  "cid": "B20-292",
-  "mode": "single",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:06:26",
-  "single_id": "S",
-  "single_name": "天地地天板是情绪分歧点、强度不对要自警",
-  "single_body": "触发：天地/地天板是重要分歧点、强度不对就自己注意 动作：见候选 B20-292；桶内无同类节点，按「宁可单列」处理。 具体数字：见候选。 原话：> [00:06:26] 见 _规则候选/ 对应批次"
- },
- {
-  "cid": "B20-293",
-  "mode": "single",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:07:06",
-  "single_id": "S",
-  "single_name": "妖股瓦解是大行情前的标志，可当情绪指标长期跟踪",
-  "single_body": "触发：妖股瓦解是大行情来临前的标志、可当情绪指标长期跟踪 动作：见候选 B20-293；桶内无同类节点，按「宁可单列」处理。 具体数字：见候选。 原话：> [00:07:06] 见 _规则候选/ 对应批次"
- },
- {
-  "cid": "B20-294",
+  "cid": "B20-304",
   "mode": "merge",
-  "target": "M11",
-  "oid": "6afe6362a4a79edf137b8005",
+  "target": "M40",
+  "oid": "6b065a6101b0ab432ede4760",
   "ts": "00:11:25",
   "brief": ""
  },
  {
-  "cid": "B20-295",
+  "cid": "B20-305",
+  "mode": "merge",
+  "target": "M44",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:13:40",
+  "brief": ""
+ },
+ {
+  "cid": "B20-306",
+  "mode": "merge",
+  "target": "M44",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:19:38",
+  "brief": ""
+ },
+ {
+  "cid": "B20-307",
   "mode": "merge",
   "target": "M40",
-  "oid": "6affb7fafe62f8f52c4deff0",
-  "ts": "00:02:21",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:05:19",
   "brief": ""
  },
  {
-  "cid": "B20-296",
+  "cid": "B20-308",
   "mode": "merge",
-  "target": "M04",
-  "oid": "6affb7fafe62f8f52c4deff0",
-  "ts": "00:03:23",
+  "target": "M44",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:05:54",
   "brief": ""
  },
  {
-  "cid": "B20-297",
+  "cid": "B20-309",
   "mode": "merge",
-  "target": "M30",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:17:48",
+  "target": "M44",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:07:02",
   "brief": ""
  },
  {
-  "cid": "B20-298",
+  "cid": "B20-310",
+  "mode": "merge",
+  "target": "M44",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:08:39",
+  "brief": ""
+ },
+ {
+  "cid": "B20-311",
+  "mode": "merge",
+  "target": "M32",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:10:01",
+  "brief": ""
+ },
+ {
+  "cid": "B20-312",
+  "mode": "merge",
+  "target": "M32",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:18:19",
+  "brief": ""
+ },
+ {
+  "cid": "B20-313",
+  "mode": "merge",
+  "target": "M32",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:02:27",
+  "brief": ""
+ },
+ {
+  "cid": "B20-314",
+  "mode": "merge",
+  "target": "M40",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:05:53",
+  "brief": ""
+ },
+ {
+  "cid": "B20-315",
+  "mode": "merge",
+  "target": "M20",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:09:05",
+  "brief": ""
+ },
+ {
+  "cid": "B20-316",
   "mode": "merge",
   "target": "M23",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:22:48",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:13:32",
   "brief": ""
  },
  {
-  "cid": "B20-299",
+  "cid": "B20-317",
   "mode": "merge",
-  "target": "M17",
-  "oid": "6b03f11d4ecad672d4102a34",
-  "ts": "00:02:43",
+  "target": "M44",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:21:35",
   "brief": ""
  },
  {
-  "cid": "B20-300",
+  "cid": "B20-318",
   "mode": "merge",
-  "target": "M05",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:04:12",
+  "target": "M44",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:03:36",
   "brief": ""
  },
  {
-  "cid": "B20-301",
+  "cid": "B20-319",
   "mode": "merge",
-  "target": "M25",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:05:12",
+  "target": "M27",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:04:11",
   "brief": ""
  },
  {
-  "cid": "B20-302",
+  "cid": "B20-320",
   "mode": "merge",
-  "target": "M25",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:12:03",
+  "target": "M44",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:06:30",
+  "brief": ""
+ },
+ {
+  "cid": "B20-321",
+  "mode": "merge",
+  "target": "M44",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:08:44",
   "brief": ""
  }
 ]

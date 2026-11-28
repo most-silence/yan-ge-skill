@@ -1,68 +1,114 @@
 [
  {
-  "cid": "B10-756",
+  "cid": "B10-764",
+  "mode": "merge",
+  "target": "M12",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:01:11",
+  "brief": ""
+ },
+ {
+  "cid": "B10-765",
   "mode": "merge",
   "target": "M11",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:00:15",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:03:16",
   "brief": ""
  },
  {
-  "cid": "B10-757",
+  "cid": "B10-766",
   "mode": "merge",
-  "target": "M14",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:08:19",
-  "brief": ""
- },
- {
-  "cid": "B10-758",
-  "mode": "merge",
-  "target": "M14",
-  "oid": "6afe6362a4a79edf137b8005",
+  "target": "M12",
+  "oid": "6b065a6101b0ab432ede4760",
   "ts": "00:11:25",
   "brief": ""
  },
  {
-  "cid": "B10-759",
-  "mode": "single",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:02:50",
-  "single_id": "S",
-  "single_name": "峰值比例法解套测算（4380 基准）",
-  "single_body": "触发：被套解套测算：峰值比例法（4380基准） 动作：见候选 B10-759；桶内无同类节点，按「宁可单列」处理。 具体数字：见候选。 原话：> [00:02:50] 见 _规则候选/ 对应批次"
- },
- {
-  "cid": "B10-760",
-  "mode": "single",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:10:39",
-  "single_id": "S",
-  "single_name": "灾后重建的反弹源：烧杠杆→敲雪球→捡便宜",
-  "single_body": "触发：灾后重建反弹源：烧杠杆→敲雪球→捡便宜 动作：见候选 B10-760；桶内无同类节点，按「宁可单列」处理。 具体数字：见候选。 原话：> [00:10:39] 见 _规则候选/ 对应批次"
- },
- {
-  "cid": "B10-761",
+  "cid": "B10-767",
   "mode": "merge",
-  "target": "M14",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:11:29",
+  "target": "M12",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:05:19",
   "brief": ""
  },
  {
-  "cid": "B10-762",
+  "cid": "B10-768",
   "mode": "merge",
-  "target": "M11",
-  "oid": "6b03f11d4ecad672d4102a34",
-  "ts": "00:06:50",
+  "target": "M12",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:05:54",
   "brief": ""
  },
  {
-  "cid": "B10-763",
+  "cid": "B10-769",
   "mode": "merge",
-  "target": "M14",
-  "oid": "6b03f11d4ecad672d4102a34",
-  "ts": "00:08:36",
+  "target": "M03",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:06:07",
+  "brief": ""
+ },
+ {
+  "cid": "B10-770",
+  "mode": "merge",
+  "target": "M12",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:07:02",
+  "brief": ""
+ },
+ {
+  "cid": "B10-771",
+  "mode": "merge",
+  "target": "M12",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:07:39",
+  "brief": ""
+ },
+ {
+  "cid": "B10-772",
+  "mode": "merge",
+  "target": "M02",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:10:01",
+  "brief": ""
+ },
+ {
+  "cid": "B10-773",
+  "mode": "merge",
+  "target": "M03",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:05:53",
+  "brief": ""
+ },
+ {
+  "cid": "B10-774",
+  "mode": "merge",
+  "target": "M03",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:15:30",
+  "brief": ""
+ },
+ {
+  "cid": "B10-775",
+  "mode": "merge",
+  "target": "M04",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:17:52",
+  "brief": ""
+ },
+ {
+  "cid": "B10-776",
+  "mode": "merge",
+  "target": "M04",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:00:18",
+  "brief": ""
+ },
+ {
+  "cid": "B10-777",
+  "mode": "merge",
+  "target": "M13",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:07:21",
   "brief": ""
  }
 ]

@@ -1,180 +1,122 @@
 [
  {
-  "cid": "B07-858",
-  "mode": "merge",
-  "target": "M11",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:00:15",
-  "brief": ""
- },
- {
-  "cid": "B07-859",
-  "mode": "merge",
-  "target": "M12",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:01:25",
-  "brief": ""
- },
- {
-  "cid": "B07-860",
-  "mode": "single",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:03:17",
-  "single_id": "S",
-  "single_name": "横盘也是消化：靠深度或靠长度，长期作战",
-  "single_body": "触发：等C5段出新：消化靠深度或长度、长期作战 动作：见候选 B07-860；桶内无同类节点，按「宁可单列」处理。 具体数字：见候选。 原话：> [00:03:17] 见 _规则候选/ 对应批次"
- },
- {
-  "cid": "B07-861",
-  "mode": "merge",
-  "target": "M26",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:04:24",
-  "brief": ""
- },
- {
-  "cid": "B07-862",
+  "cid": "B07-880",
   "mode": "merge",
   "target": "M28",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:04:53",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:03:16",
   "brief": ""
  },
  {
-  "cid": "B07-863",
-  "mode": "single",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:08:40",
-  "single_id": "S",
-  "single_name": "背驰未形成则技术不支持，先放一放再等",
-  "single_body": "触发：背池未形成则技术不支持、先放一下再等 动作：见候选 B07-863；桶内无同类节点，按「宁可单列」处理。 具体数字：见候选。 原话：> [00:08:40] 见 _规则候选/ 对应批次"
- },
- {
-  "cid": "B07-864",
+  "cid": "B07-881",
   "mode": "merge",
-  "target": "M28",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:11:25",
+  "target": "M08",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:07:49",
   "brief": ""
  },
  {
-  "cid": "B07-865",
+  "cid": "B07-882",
   "mode": "merge",
-  "target": "M40",
-  "oid": "6affb7fafe62f8f52c4deff0",
-  "ts": "00:02:21",
+  "target": "M27",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:09:12",
   "brief": ""
  },
  {
-  "cid": "B07-866",
+  "cid": "B07-883",
   "mode": "merge",
-  "target": "M29",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:04:10",
+  "target": "M31",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:14:53",
   "brief": ""
  },
  {
-  "cid": "B07-867",
+  "cid": "B07-884",
   "mode": "merge",
-  "target": "M21",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:08:12",
+  "target": "M31",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:02:40",
   "brief": ""
  },
  {
-  "cid": "B07-868",
-  "mode": "merge",
-  "target": "M40",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:11:29",
-  "brief": ""
- },
- {
-  "cid": "B07-869",
-  "mode": "merge",
-  "target": "M19",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:13:53",
-  "brief": ""
- },
- {
-  "cid": "B07-870",
-  "mode": "merge",
-  "target": "M35",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:18:43",
-  "brief": ""
- },
- {
-  "cid": "B07-871",
-  "mode": "merge",
-  "target": "M05",
-  "oid": "6b03f11d4ecad672d4102a34",
-  "ts": "00:01:39",
-  "brief": ""
- },
- {
-  "cid": "B07-872",
+  "cid": "B07-885",
   "mode": "merge",
   "target": "M17",
-  "oid": "6b03f11d4ecad672d4102a34",
-  "ts": "00:02:43",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:07:39",
   "brief": ""
  },
  {
-  "cid": "B07-873",
+  "cid": "B07-886",
   "mode": "merge",
-  "target": "M40",
-  "oid": "6b03f11d4ecad672d4102a34",
-  "ts": "00:08:36",
+  "target": "M22",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:10:01",
   "brief": ""
  },
  {
-  "cid": "B07-874",
+  "cid": "B07-887",
   "mode": "merge",
-  "target": "M05",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:04:12",
+  "target": "M21",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:18:19",
   "brief": ""
  },
  {
-  "cid": "B07-875",
+  "cid": "B07-888",
   "mode": "merge",
-  "target": "M30",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:05:12",
+  "target": "M31",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:05:53",
   "brief": ""
  },
  {
-  "cid": "B07-876",
+  "cid": "B07-889",
   "mode": "merge",
-  "target": "M05",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:10:24",
+  "target": "M27",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:09:05",
   "brief": ""
  },
  {
-  "cid": "B07-877",
+  "cid": "B07-890",
   "mode": "merge",
-  "target": "M25",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:12:03",
+  "target": "M27",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:12:29",
   "brief": ""
  },
  {
-  "cid": "B07-878",
-  "mode": "merge",
-  "target": "M02",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:11:19",
-  "brief": ""
- },
- {
-  "cid": "B07-879",
+  "cid": "B07-891",
   "mode": "merge",
   "target": "M23",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:16:29",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:17:52",
+  "brief": ""
+ },
+ {
+  "cid": "B07-892",
+  "mode": "merge",
+  "target": "M17",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:19:09",
+  "brief": ""
+ },
+ {
+  "cid": "B07-893",
+  "mode": "merge",
+  "target": "M15",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:04:52",
+  "brief": ""
+ },
+ {
+  "cid": "B07-894",
+  "mode": "merge",
+  "target": "M27",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:05:48",
   "brief": ""
  }
 ]

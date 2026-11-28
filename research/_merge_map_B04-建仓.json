@@ -1,10 +1,50 @@
 [
  {
-  "cid": "B04-323",
+  "cid": "B04-324",
   "mode": "merge",
   "target": "M06",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:22:48",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:03:47",
+  "brief": ""
+ },
+ {
+  "cid": "B04-325",
+  "mode": "merge",
+  "target": "M03",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:05:19",
+  "brief": ""
+ },
+ {
+  "cid": "B04-326",
+  "mode": "merge",
+  "target": "M06",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:01:14",
+  "brief": ""
+ },
+ {
+  "cid": "B04-327",
+  "mode": "merge",
+  "target": "M06",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:12:29",
+  "brief": ""
+ },
+ {
+  "cid": "B04-328",
+  "mode": "merge",
+  "target": "M07",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:13:32",
+  "brief": ""
+ },
+ {
+  "cid": "B04-329",
+  "mode": "merge",
+  "target": "M06",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:21:35",
   "brief": ""
  }
 ]

@@ -1,42 +1,26 @@
 [
  {
-  "cid": "B09-435",
+  "cid": "B09-440",
   "mode": "merge",
-  "target": "M06",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:00:55",
+  "target": "M01",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:02:40",
   "brief": ""
  },
  {
-  "cid": "B09-436",
+  "cid": "B09-441",
   "mode": "merge",
-  "target": "M02",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:07:34",
+  "target": "M24",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:07:39",
   "brief": ""
  },
  {
-  "cid": "B09-437",
+  "cid": "B09-442",
   "mode": "merge",
-  "target": "M16",
-  "oid": "6affb7fafe62f8f52c4deff0",
-  "ts": "00:02:08",
-  "brief": ""
- },
- {
-  "cid": "B09-438",
-  "mode": "merge",
-  "target": "M22",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:10:24",
-  "brief": ""
- },
- {
-  "cid": "B09-439",
-  "mode": "merge",
-  "target": "M14",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:11:19",
+  "target": "M34",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:07:10",
   "brief": ""
  }
 ]

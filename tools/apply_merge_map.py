@@ -75,11 +75,19 @@ def main():
         return m.group(1) if m else None
 
     # 证据行按 target 分组
-    # 轮次标签：已有「第二轮」则本轮为第三轮（batch-102/103/104/105）
-    is_third = "第二轮增量并入" in t
-    round_tag = "第三轮" if is_third else "第二轮"
-    round_date = "2026-11-28" if is_third else "2026-11-18"
-    round_batches = "batch-102/103/104/105" if is_third else "batch-99/100/101"
+    # 轮次自适应：按文件里已有的「第N轮增量并入」标记推到下一轮
+    CN = {"二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7}
+    NUM2CN = {v: k for k, v in CN.items()}
+    ROUND_META = {
+        2: ("2026-11-18", "batch-99/100/101"),
+        3: ("2026-11-28", "batch-102/103/104/105"),
+        4: ("2026-11-28", "batch-106"),
+    }
+    done_rounds = [CN[c] for c in CN if f"第{c}轮增量并入" in t]
+    cur = max(done_rounds) if done_rounds else 1
+    nxt = cur + 1
+    round_tag = f"第{NUM2CN.get(nxt, nxt)}轮"
+    round_date, round_batches = ROUND_META.get(nxt, ("2026-11-28", "batch-106"))
     ev_prefix = f"增量（{round_tag} {round_date}）"
 
     ev_by_target = {}

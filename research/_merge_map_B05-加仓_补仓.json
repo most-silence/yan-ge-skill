@@ -1,67 +1,66 @@
 [
  {
-  "cid": "B05-458",
+  "cid": "B05-466",
   "mode": "merge",
   "target": "M26",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:00:43",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:05:41",
   "brief": ""
  },
  {
-  "cid": "B05-459",
-  "mode": "merge",
-  "target": "M28",
-  "oid": "6afe6362a4a79edf137b8005",
-  "ts": "00:04:53",
-  "brief": ""
- },
- {
-  "cid": "B05-460",
-  "mode": "merge",
-  "target": "M40",
-  "oid": "6affb7fafe62f8f52c4deff0",
-  "ts": "00:02:21",
-  "brief": ""
- },
- {
-  "cid": "B05-461",
-  "mode": "merge",
-  "target": "M12",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:06:33",
-  "brief": ""
- },
- {
-  "cid": "B05-462",
-  "mode": "merge",
-  "target": "M40",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:11:29",
-  "brief": ""
- },
- {
-  "cid": "B05-463",
-  "mode": "single",
-  "oid": "6b0387946f7bbb70cd596112",
-  "ts": "00:16:08",
-  "single_id": "S",
-  "single_name": "学费按比例 50% 与亏损分档自查",
-  "single_body": "触发：学费按比例50%与亏损分档自查 动作：见候选 B05-463；桶内无同类节点，按「宁可单列」处理。 具体数字：见候选。 原话：> [00:16:08] 见 _规则候选/ 对应批次"
- },
- {
-  "cid": "B05-464",
-  "mode": "merge",
-  "target": "M11",
-  "oid": "6b03f11d4ecad672d4102a34",
-  "ts": "00:06:50",
-  "brief": ""
- },
- {
-  "cid": "B05-465",
+  "cid": "B05-467",
   "mode": "merge",
   "target": "M13",
-  "oid": "6b04c6ba01b0ab432edd03fc",
-  "ts": "00:06:28",
+  "oid": "6b065a6101b0ab432ede4760",
+  "ts": "00:07:49",
+  "brief": ""
+ },
+ {
+  "cid": "B05-468",
+  "mode": "merge",
+  "target": "M26",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:03:47",
+  "brief": ""
+ },
+ {
+  "cid": "B05-469",
+  "mode": "merge",
+  "target": "M13",
+  "oid": "6b07a01ed234c4df10076c02",
+  "ts": "00:07:39",
+  "brief": ""
+ },
+ {
+  "cid": "B05-470",
+  "mode": "merge",
+  "target": "M26",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:09:05",
+  "brief": ""
+ },
+ {
+  "cid": "B05-471",
+  "mode": "merge",
+  "target": "M13",
+  "oid": "6b08e1967ded7f35713585cb",
+  "ts": "00:12:29",
+  "brief": ""
+ },
+ {
+  "cid": "B05-472",
+  "mode": "merge",
+  "target": "M26",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:04:11",
+  "brief": ""
+ },
+ {
+  "cid": "B05-473",
+  "mode": "merge",
+  "target": "M12",
+  "oid": "6b0943ce8006ecbdc5f9e293",
+  "ts": "00:04:52",
   "brief": ""
  }
 ]
