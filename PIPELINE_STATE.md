@@ -638,3 +638,12 @@ esearch/_merge_map_<桶>.json，格式 [{cid,mode:merge|single,target,oid,ts,bri
 ### 状态
 - `SKILL.md` **仍 v0.6**；v0.7 只在 `SKILL_v0.7_candidate.md`，等用户过目后再替换
 - paired 盲评（达尔文 N=3）仍未跑；生成式自评噪声大，改用机械覆盖检查代替
+
+### 环境坑（本次新增）
+- DSH shell 里的 `git` 是 niugit（2.56.0.niugit），**没有 credential-manager**，push 会报
+  `git: 'credential-manager' is not a git command` → 必须用系统 git `/c/Program Files/Git/cmd/git.exe`
+- 直连 github 会 `Connection was reset`；`http.proxy` 空值不行，要走本机 xray 的 socks：
+  `git -c http.proxy=socks5h://127.0.0.1:10808 push origin master`（10808 是 xray socks，10809 http 未监听）
+- `git push -c ...` 语法错误（`-c` 属于 git 而非子命令），正确是 `git -c key=val push`
+- Windows 下不要 `ls CON`，会挂死并转后台 job
+
