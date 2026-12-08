@@ -54,3 +54,9 @@ sources/05-播客转写/_归并_增量前备份/
 sources/05-播客转写/_规则池_pre增量.json
 
 _merge_partial_backup/
+
+# 归并临时产物（2026-12-09 补）
+research/_b18_parts/
+research/_check_*.py
+research/_mk_merge_map_*.py
+research/_merge_map_r*_backup/
