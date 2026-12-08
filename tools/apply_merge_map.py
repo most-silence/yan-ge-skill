@@ -62,6 +62,14 @@ def main():
     f = MERGE / f"{bucket}.md"
     t = f.read_text(encoding="utf-8")
 
+    # 全局幂等闸门：cid 已在文件里出现过（证据行 / 对账单列 / 节点标题）就整条跳过。
+    # 没有这道闸门，重复 apply 会把轮次一路推到 六、七 并写出重复节点（2026-12-08 事故）。
+    before = len(entries)
+    entries = [e for e in entries if e["cid"] not in t]
+    n_dup = before - len(entries)
+    if n_dup:
+        print(f"  ⏭ 已有 {n_dup} 条 cid 在文件中，跳过（幂等）")
+
     # 节点标题格式：### M01 · / ### B07-M45 · / #### A01 ·（B18 四级）
     NODE_RE = r"^(#{3,4})\s+(?:[A-Z]\d{2}-)?([A-Z]\d+(?:-[A-Z])?)\s*·"
 
@@ -82,6 +90,7 @@ def main():
         2: ("2026-11-18", "batch-99/100/101"),
         3: ("2026-11-28", "batch-102/103/104/105"),
         4: ("2026-11-28", "batch-106"),
+        5: ("2026-12-08", "batch-107/108/109/110"),
     }
     done_rounds = [CN[c] for c in CN if f"第{c}轮增量并入" in t]
     cur = max(done_rounds) if done_rounds else 1
