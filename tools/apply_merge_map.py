@@ -62,13 +62,23 @@ def main():
     f = MERGE / f"{bucket}.md"
     t = f.read_text(encoding="utf-8")
 
-    # 全局幂等闸门：cid 已在文件里出现过（证据行 / 对账单列 / 节点标题）就整条跳过。
-    # 没有这道闸门，重复 apply 会把轮次一路推到 六、七 并写出重复节点（2026-12-08 事故）。
+    # target 兼容两种写法：agent 有时写 "B07-M18"（带桶前缀），
+    # 而 block_id() 返回的是去掉前缀的 "M18"。统一去前缀再比对。
+    for e in entries:
+        if e.get("target"):
+            e["target"] = re.sub(r"^[A-Z]\d{2}-", "", str(e["target"]).strip())
+
+    # 全局幂等闸门：只有真正落过盘才算重复——
+    # ① 已有一条证据行指到该 cid；② 单列节点里已写「归入了：该 cid」。
+    # 对账表里出现过 cid 不算（那是旧脚本残留，本轮要补证据行）。
+    def _landed(cid):
+        return bool(re.search(r"增量（[^）]*）：\s*" + re.escape(cid) + r"（", t)
+                    or re.search(r"- \*\*归入了\*\*：" + re.escape(cid) + r"\b", t))
     before = len(entries)
-    entries = [e for e in entries if e["cid"] not in t]
+    entries = [e for e in entries if not _landed(e["cid"])]
     n_dup = before - len(entries)
     if n_dup:
-        print(f"  ⏭ 已有 {n_dup} 条 cid 在文件中，跳过（幂等）")
+        print(f"  ⏭ 已有 {n_dup} 条 cid 已落盘，跳过（幂等）")
 
     # 节点标题格式：### M01 · / ### B07-M45 · / #### A01 ·（B18 四级）
     NODE_RE = r"^(#{3,4})\s+(?:[A-Z]\d{2}-)?([A-Z]\d+(?:-[A-Z])?)\s*·"
@@ -91,6 +101,7 @@ def main():
         3: ("2026-11-28", "batch-102/103/104/105"),
         4: ("2026-11-28", "batch-106"),
         5: ("2026-12-08", "batch-107/108/109/110"),
+        6: ("2026-12-16", "batch-111/112"),
     }
     done_rounds = [CN[c] for c in CN if f"第{c}轮增量并入" in t]
     cur = max(done_rounds) if done_rounds else 1
@@ -189,6 +200,8 @@ def main():
     rows = []
     for e in entries:
         tgt = e["target"] if e["mode"] == "merge" else f"单列 {e.get('single_id','')}"
+        if f"| {e['cid']} |" in t:   # 对账表内已有该 cid 的行就跳过
+            continue
         rows.append(f"{e['cid']} | → {tgt}")
     rec = []
     for i in range(0, len(rows), 4):
@@ -196,7 +209,17 @@ def main():
         ch += [" | "] * (4 - len(ch))
         rec.append("| " + " | ".join(ch) + " |")
     if rec:
-        t = t.rstrip() + "\n" + "\n".join(rec) + "\n"
+        # 插到最后一条表格行之后：文件尾部常有「> 对账校验：…」注释，不能压到它后面
+        ls = t.rstrip("\n").split("\n")
+        last_tab = None
+        for i, ln in enumerate(ls):
+            if ln.lstrip().startswith("| "):
+                last_tab = i
+        if last_tab is None:
+            t = t.rstrip() + "\n" + "\n".join(rec) + "\n"
+        else:
+            ls[last_tab + 1:last_tab + 1] = rec
+            t = "\n".join(ls) + "\n"
         n_rec = len(rows)
 
     # 标记
