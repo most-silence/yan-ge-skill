@@ -90,7 +90,8 @@ def list_episodes():
     body = fetch_json(f"https://www.xiaoyuzhoufm.com/podcast/{PODCAST_ID}")
     data = next_data(body)
     eps = data["props"]["pageProps"]["podcast"]["episodes"]
-    return [{"oid": e.get("eid", ""), "title": e.get("title", "").strip()}
+    return [{"oid": e.get("eid", ""), "title": e.get("title", "").strip(),
+             "pub_date": e.get("pubDate", "")}
             for e in eps if e.get("eid")]
 
 
@@ -121,6 +122,10 @@ def main():
         print(f"⚠️ 列表页仅 {len(eps)} 期，疑似解析失效，不下结论")
         return 2
 
+    if known and not any(norm_title(e["title"]) in known for e in eps):
+        print("⚠️ 官方列表与本地标题零重叠，需要检查解析及历史覆盖范围")
+        return 2
+
     new = [e for e in eps if norm_title(e["title"]) not in known]
     print(f"官方最新 {len(eps)} 期，其中未收录 {len(new)} 期")
 
@@ -140,7 +145,8 @@ def main():
             print(f"  {e['title'][:24]} 单集页失败：{ex}")
             url, dur = "", 0
         manifest.append({"oid": e["oid"], "title": e["title"],
-                         "media_url": url, "duration_sec": dur})
+                         "media_url": url, "duration_sec": dur,
+                         "pub_date": e.get("pub_date", "")})
         print(f"  {e['title'][:28]:<30} {dur//60}分 {'✓直链' if url else '✗无直链'}")
         time.sleep(1.5)
 

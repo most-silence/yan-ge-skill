@@ -39,8 +39,10 @@ def round_of_batch(n: int) -> tuple[str, str] | None:
         return ("四", "2026-11-28")
     if 107 <= n <= 110:
         return ("五", "2026-12-08")
-    if n >= 111:
+    if 111 <= n <= 112:
         return ("六", "2026-12-16")
+    if n >= 113:
+        return ("七", "2026-12-20")
     return None
 
 

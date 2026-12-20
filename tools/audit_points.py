@@ -118,6 +118,8 @@ def role_of(text):
 def window_range(bars_by_date, center_date, window_days):
     """取中心日期前后 N 个交易日的真实高低点"""
     dates = sorted(bars_by_date)
+    if not dates or center_date < dates[0] or center_date > dates[-1]:
+        return None
     if center_date not in bars_by_date:
         prev = [d for d in dates if d <= center_date]
         if not prev:

@@ -4,7 +4,7 @@
 
 make_batch_input.py 需要官方列表里的 title/date/duration 才能写出批头。
 check_new_episodes.py 只写 manifest（无 date 字段），这里补：
-  日期优先用 oid 前 8 位 hex 的 UTC 时间戳，取不到再解析标题里的「26.12.8」。
+   日期优先用官方 pubDate，旧清单回退到 oid 时间戳及标题。
 """
 import json
 import re
@@ -33,19 +33,26 @@ def date_from_title(t):
     return f"20{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
 
 
+def date_from_publication(value):
+    if not value:
+        return None
+    return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(CN).strftime("%Y-%m-%d")
+
+
 old = json.loads(OFF.read_text(encoding="utf-8")) if OFF.exists() else []
 by = {x["oid"]: x for x in old}
 added = 0
 for e in json.loads(MAN.read_text(encoding="utf-8")):
-    if e["oid"] in by:
-        continue
+    exists = e["oid"] in by
     by[e["oid"]] = {
         "oid": e["oid"],
         "title": e["title"],
-        "date": date_from_oid(e["oid"]) or date_from_title(e["title"]) or "无日期",
+        "date": date_from_publication(e.get("pub_date")) or date_from_oid(e["oid"]) or date_from_title(e["title"]) or "无日期",
+        "date_source": "official_pubDate" if e.get("pub_date") else "oid_or_title_fallback",
+        "pub_date": e.get("pub_date", ""),
         "duration": e.get("duration_sec", 0),
     }
-    added += 1
+    added += not exists
 
 out = sorted(by.values(), key=lambda x: x.get("date", ""))
 OFF.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

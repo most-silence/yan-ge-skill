@@ -44,6 +44,7 @@ desktop.ini
 
 # ===== 增量管线临时/探测脚本 =====
 tools/_probe_*.py
+tools/_*.py
 tools/fix_*.py
 tools/merge_X_increment.py
 tools/fetch_new_meta.py
